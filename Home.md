@@ -16,7 +16,7 @@ HPC is the back-end of most computing today. The cloud for the most part is driv
 
 ## 3. Ubiquitous against various different interaction and display technologies.
 
-[[https://github.com/nixz/VueNix.wiki/blob/master/images/VueNixImages.001.png]]
+[[https://github.com/nixz/VueNix.wiki/blob/master/images/VueNixImages.003.png]]
 
 Peripheral devices and technologies have advantages when used with some data and visualization than others. Often we need to be able to match the right technology with the right type of work. The goal of software is that it has to be ubiquitous and has to run in various display and interaction environments. Users should be able to migrate to different environments without closing any sessions.
 
