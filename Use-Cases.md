@@ -19,3 +19,5 @@ Each user can create one session with VueNix. The 1 on the ends of diagram indic
 Multiple users can join the Visualization session. and also create multiple pipelines within the same session. At present there is no authenticating method for users and in essence all users can participate in the same session.
 
 <img src="https://github.com/VizCenter/VueNix/wiki/images/JoinSession.png" width="400">
+
+## Pipeline
