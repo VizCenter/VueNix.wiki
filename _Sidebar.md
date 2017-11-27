@@ -4,7 +4,7 @@
 
 [Requirements]()
 
-[Use-Cases]()
+[Use-Cases](https://github.com/VizCenter/VueNix/wiki/Use-Cases)
 
 [Design]()
 
