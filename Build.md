@@ -1,0 +1,1 @@
+How to build in Windows and linux
