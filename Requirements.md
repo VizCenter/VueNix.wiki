@@ -1,4 +1,4 @@
-# The requirements are divided as per the business cases
+# The requirements are divided as per the three goals of VueNix
 
 We have 3 business cases and we will be dividing the requirements document in these categories.
 
