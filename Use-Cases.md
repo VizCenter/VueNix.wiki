@@ -1,4 +1,4 @@
-#The workflow has the following components.
+# The workflow has the following components.
 
 
 * Session: A session is represents a connection where a user is connected to VueNix. Once they are connected they can create one or more data flow pipelines. 
