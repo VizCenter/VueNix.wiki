@@ -6,8 +6,12 @@
 
 [Use-Cases](https://github.com/VizCenter/VueNix/wiki/Use-Cases)
 
-[Design]()
+[Old Design]()
 
-[Implementations]()
+[Old Implementations]()
 
-[Project Management]()
+[Current Design]()
+
+[Current Implementations]()
+
+[Project Management Tools]()
