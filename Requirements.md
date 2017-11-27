@@ -1,6 +1,5 @@
-# The requirements are divided as per the three goals of VueNix
+# Requirements divided into 3 categories/goals of VueNix
 
-We have 3 business cases and we will be dividing the requirements document in these categories.
 
 ## Workspace Environment
 
