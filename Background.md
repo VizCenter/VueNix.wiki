@@ -1,12 +1,13 @@
 
-<img src="https://github.com/VizCenter/VueNix/wiki/images/arch.png">
 
 
 The Shell 3D Visualization center is a Visualization lab designed around service. We aim at exploiting current technology and making it usable to our wide base of users. Our user community typically includes researchers and scientists with large data and massive computing requirements.
 
 Visualization has traditionally been an afterthought with many HPC users [ref?]. However we have been successful as a center in garnering use-cases that bring visualization to the forefront for many research activities conducted at the University of Wyoming. The team typically uses off the shelf tools and assists the users gain quick insight into their data using immersive technologies at the center.
 
-Figure 1 describes the various technologies at the center. We have one 4 sided cave, three 3x2 tiled walls, a large front projected stereo screen, one mini-flex, and multiple HMD's (not shown). All these are connected via high bandwidth fiber to HPC cluster backed maintained by the Advanced Research Computing Center (ARCC) and through them to the HPC clusters at the National Center for Atmospheric Research (NCAR).
+<img src="https://github.com/VizCenter/VueNix/wiki/images/arch.png">
+
+Figure above describes the various technologies at the center. We have one 4 sided cave, three 3x2 tiled walls, a large front projected stereo screen, one mini-flex, and multiple HMD's (not shown). All these are connected via high bandwidth fiber to HPC cluster backed maintained by the Advanced Research Computing Center (ARCC) and through them to the HPC clusters at the National Center for Atmospheric Research (NCAR).
 
 We have four full time dedicated staff and approximately 10 student interns to help support and run the facility and its users. The hardware and software stack is also listed in the image. Some of the most commonly used tools are Unity3D, Google Earth, VRUI, ParaView and VMD.
 
