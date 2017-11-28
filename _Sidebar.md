@@ -8,6 +8,8 @@
 
 [Design Overview](https://github.com/VizCenter/VueNix/wiki/Design-Overview)
 
+[Implementation Overview](https://github.com/VizCenter/VueNix/wiki/Implementation-Overview)
+
 [Old Design](https://github.com/VizCenter/VueNix/wiki/Old-Design)
 
 [Old Implementation](https://github.com/VizCenter/VueNix/wiki/Old-Implementation)
