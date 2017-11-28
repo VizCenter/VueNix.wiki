@@ -10,7 +10,7 @@ Welcome to the VueNix wiki. To learn more about the project please feel free to 
 
 [Use-Cases](https://github.com/VizCenter/VueNix/wiki/Use-Cases)
 
-[Design Overview](https://github.com/VizCenter/VueNix/wiki/High-Level)
+[Design Overview](https://github.com/VizCenter/VueNix/wiki/Design-Overview)
 
 [Old Design](https://github.com/VizCenter/VueNix/wiki/Old-Design)
 
