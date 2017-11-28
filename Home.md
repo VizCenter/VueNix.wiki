@@ -2,8 +2,6 @@ Welcome to the VueNix wiki
 
 # Index
 
-***
-
 [Goals](https://github.com/VizCenter/VueNix/wiki/Goals)
 
 [Background](https://github.com/VizCenter/VueNix/wiki/Background)
