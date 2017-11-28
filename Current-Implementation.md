@@ -1,1 +1,5 @@
 <img src="https://github.com/VizCenter/VueNix/wiki/images/VueNixUpdateImages.029.png">
+
+In the classical "Worse is Better vs The Right Thing" approach. This implementation takes the Worse is Better route. It has quicker time to market and can leverage other opensource tool-kits. Here we are using two tools namely ParaView and Vrui. For now however the the VRUI component is actually two separate VR implementation. One using paraview native OpenVR plugin and another using Vrui.
+
+Paraview has in it most of the concepts and implementation to do quick prototype. The proxy framework makes it easy to use HPC resources and the multi-client capability makes it easy to connect various clients to the same session. All we need to do it make clients which are device independent i.e clients which can run in CAVES, HMD's etc.
