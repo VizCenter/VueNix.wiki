@@ -6,6 +6,8 @@
 
 [Use-Cases](https://github.com/VizCenter/VueNix/wiki/Use-Cases)
 
+[High Level Design Overview] (https://github.com/VizCenter/VueNix/wiki/High-Level)
+
 [Old Design]()
 
 [Old Implementations]()
