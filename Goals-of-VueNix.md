@@ -1,4 +1,4 @@
-# Welcome to the VueNix wiki!
+# Goals
 
 VueNix is a Scientific Visualization Toolkit which works in Immersive Environments. The three goals of VueNix are as follows
 
