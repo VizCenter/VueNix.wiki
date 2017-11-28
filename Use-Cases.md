@@ -53,21 +53,33 @@ The nodes that get added into the pipeline are of two basic types. The node prov
 
 ### Adding Sources into pipeline
 
+The source that is selected from the sources menu basically creates a new pipeline. A source has no input connection and so it always gets applied to the root of the tree. Once the source is selected from the Source Menu it immediately becomes visible in the Pipeline View as a new pipeline
+
 <img src="https://github.com/VizCenter/VueNix/wiki/images/addsources.png" width="400">
 
 ### Adding Filters into pipeline
+
+Once sources are added we can next apply various filters. Filters take the source and process it to give another data format. Filters can be of various types but it has a source and a sink. Therefore we need to have an existing node already present in the pipeline to apply a filter properly. The Pipeline Viewer enables one to navigate all the nodes present on it and make one current. The filters get applied to the current node.
 
 <img src="https://github.com/VizCenter/VueNix/wiki/images/addfilters.png" width="400">
 
 ### Removing Node from pipeline
 
+The pipeline viewer enables one to navigate all the elements in the pipeline and enable the current node. However we could simply remove the selected node from the pipeline browser.
+
 <img src="https://github.com/VizCenter/VueNix/wiki/images/removenode.png" width="400">
+
+### Enable/ Disable nodes
+The pipeline browser can also let one enable and disable nodes. The process is similar to removing a node but instead of deleting the current node we simply toggle it to be enabled or disabled. This means that the object will either be shown or not in the environment.
 
 ### Overall View
 
+Below we see all the functionality in one image. 
+
 <img src="https://github.com/VizCenter/VueNix/wiki/images/GUI.png" width="400">
 
-## High Performance
+## High Performance 
+
 <img src="https://github.com/VizCenter/VueNix/wiki/images/GUIProxy.png" width="400">
 
 ## Ubiquitous 
