@@ -1,4 +1,4 @@
-[Introduction](https://github.com/VizCenter/VueNix/wiki/Home)
+[Goals](https://github.com/VizCenter/VueNix/wiki/Goals)
 
 [Background](https://github.com/VizCenter/VueNix/wiki/Background)
 
