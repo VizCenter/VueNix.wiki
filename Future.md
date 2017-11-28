@@ -15,3 +15,5 @@ On OpenVR wiki it says that they will be working with OSVR. If so then there may
 Currently Sensei only has a push paradigm. This means that the simulation streams data to the front-end while it is running. However there is no mechanims to send parameters the other way and steer the simulation from the visualization and interaction frontend. Also currently the visualization pipeline has to be premade and hardcoded into the simulation code. It would be interesting to see how we could make this more flexible and have the pipeline get created on the fly. It is another step from steering where we are not just changing parameters but in effect we are changing the code on the simulator at run-time.
 
 # Wrap the client server wrapping in Common Lisp
+
+This is a secret sauce to get some of the magic I want to happen with In-Situ.
