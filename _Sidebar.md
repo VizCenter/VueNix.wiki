@@ -1,6 +1,6 @@
 [Introduction](https://github.com/VizCenter/VueNix/wiki/Home)
 
-[Background]()
+[Background](https://github.com/VizCenter/VueNix/wiki/Background)
 
 [Requirements](https://github.com/VizCenter/VueNix/wiki/Requirements)
 
