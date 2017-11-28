@@ -1,4 +1,7 @@
 
+<img src="https://github.com/VizCenter/VueNix/wiki/images/arch.png" width="400">
+
+
 The Shell 3D Visualization center is a Visualization lab designed around service. We aim at exploiting current technology and making it usable to our wide base of users. Our user community typically includes researchers and scientists with large data and massive computing requirements.
 
 Visualization has traditionally been an afterthought with many HPC users [ref?]. However we have been successful as a center in garnering use-cases that bring visualization to the forefront for many research activities conducted at the University of Wyoming. The team typically uses off the shelf tools and assists the users gain quick insight into their data using immersive technologies at the center.
