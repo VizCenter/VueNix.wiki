@@ -1,4 +1,4 @@
-# Requirements divided into 3 categories/goals of VueNix
+Requirements divided into 3 goals of VueNix
 
 
 ## Work in VR
