@@ -1,1 +1,3 @@
 <img src="https://github.com/VizCenter/VueNix/wiki/images/VueNixUpdateImages.019.png">
+
+The image shows the ideal view of a working system with all its components. It it primarily divided into Ubiquitous Viz front-end and a Super-computing HPC back-end. The back-end is parallel and distributed as seen in the picture. The front-end has proxy nodes. Which are like managers for the back-end nodes. The proxies can be malleable and has the capability to move between various environments. The IO manager gives a layer of device independence and can help the same session run on multiple environments.
