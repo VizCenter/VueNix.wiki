@@ -53,33 +53,25 @@ The nodes that get added into the pipeline are of two basic types. The node prov
 
 ### Adding Sources into pipeline
 
+<img src="https://github.com/VizCenter/VueNix/wiki/images/addsources.png" width="400">
+
 ### Adding Filters into pipeline
-
-### Removing Nodes from pipeline
-
-### Overall View
-## High Performance
-
-## Ubiquitous 
 
 <img src="https://github.com/VizCenter/VueNix/wiki/images/addfilters.png" width="400">
 
-<img src="https://github.com/VizCenter/VueNix/wiki/images/addsources.png" width="400">
-
-
-
-<img src="https://github.com/VizCenter/VueNix/wiki/images/GUI.png" width="400">
-
-<img src="https://github.com/VizCenter/VueNix/wiki/images/GUIProxy.png" width="400">
-
-
-
+### Removing Node from pipeline
 
 <img src="https://github.com/VizCenter/VueNix/wiki/images/removenode.png" width="400">
 
+### Overall View
 
+<img src="https://github.com/VizCenter/VueNix/wiki/images/GUI.png" width="400">
+
+## High Performance
+<img src="https://github.com/VizCenter/VueNix/wiki/images/GUIProxy.png" width="400">
+
+## Ubiquitous 
 
 <img src="https://github.com/VizCenter/VueNix/wiki/images/sessionubi.png" width="400">
-
 
 <img src="https://github.com/VizCenter/VueNix/wiki/images/workspace.png" width="400">
