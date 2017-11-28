@@ -1,4 +1,4 @@
-# The workflow has the following components.
+# This document describes various use-cases 
 
 
 * Session: A session is represents a connection where a user is connected to VueNix. Once they are connected they can create one or more data flow pipelines. 
@@ -6,7 +6,6 @@
 * Pipeline: A pipeline is essentially a tree of nodes. There are three categories of nodes i.e. a data source node which is the starting data which has no inputs but just has an output. A sequence of algorithm nodes applied to one another. The algorithms a set of various algorithms applied to one another and a sink. Other users can join the session. The session can have one or more data flow pipelines
 
 
-## Session
 
 ### Creating a session 
 
