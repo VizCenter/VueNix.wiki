@@ -61,7 +61,7 @@ The source that is selected from the sources menu basically creates a new pipeli
 
 Once sources are added we can next apply various filters. Filters take the source and process it to give another data format. Filters can be of various types but it has a source and a sink. Therefore we need to have an existing node already present in the pipeline to apply a filter properly. The Pipeline Viewer enables one to navigate all the nodes present on it and make one current. The filters get applied to the current node.
 
-<img src="https://github.com/VizCenter/VueNix/wiki/images/addfilters.png" width="400">
+<img src="https://github.com/VizCenter/VueNix/wiki/images/addfilters.png" width="800">
 
 ### Removing Node from pipeline
 
