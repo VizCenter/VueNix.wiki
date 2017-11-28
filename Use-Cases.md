@@ -51,6 +51,13 @@ The nodes that get added into the pipeline are of two basic types. The node prov
 
 <img src="https://github.com/VizCenter/VueNix/wiki/images/nodetypes.png" width="400">
 
+### Adding Sources into pipeline
+
+### Adding Filters into pipeline
+
+### Removing Nodes from pipeline
+
+### Overall View
 ## High Performance
 
 ## Ubiquitous 
