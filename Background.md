@@ -1,5 +1,5 @@
 
-<img src="https://github.com/VizCenter/VueNix/wiki/images/arch.png" width="400">
+<img src="https://github.com/VizCenter/VueNix/wiki/images/arch.png">
 
 
 The Shell 3D Visualization center is a Visualization lab designed around service. We aim at exploiting current technology and making it usable to our wide base of users. Our user community typically includes researchers and scientists with large data and massive computing requirements.
