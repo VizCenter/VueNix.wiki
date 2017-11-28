@@ -1,4 +1,4 @@
-Welcome to the VueNix wiki
+Welcome to the VueNix wiki. To learn more about the project please feel free to browse through the links.
 
 # Index
 
