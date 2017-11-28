@@ -12,6 +12,8 @@ Welcome to the VueNix wiki. To learn more about the project please feel free to 
 
 [Design Overview](https://github.com/VizCenter/VueNix/wiki/Design-Overview)
 
+[Implementation Overview](https://github.com/VizCenter/VueNix/wiki/Implementation-Overview)
+
 [Old Design](https://github.com/VizCenter/VueNix/wiki/Old-Design)
 
 [Old Implementation](https://github.com/VizCenter/VueNix/wiki/Old-Implementation)
