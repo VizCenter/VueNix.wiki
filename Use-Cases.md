@@ -1,4 +1,8 @@
-# This document describes various use-cases 
+ 
+Use-Cases are divided into 3 goals of VueNix.
+* Work in VR
+* High Performance
+* Ubiquitous
 
 ## Work in VR
 
