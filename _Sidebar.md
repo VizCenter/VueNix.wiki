@@ -16,4 +16,4 @@
 
 [Future TODO]()
 
-[Project Management Tools]()
+[Project Management](https://github.com/VizCenter/VueNix/wiki/ProjectMgmt)
