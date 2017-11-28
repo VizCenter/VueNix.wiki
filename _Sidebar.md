@@ -8,14 +8,14 @@
 
 [Design Overview](https://github.com/VizCenter/VueNix/wiki/High-Level)
 
-[Old Design]()
+[Old Design](https://github.com/VizCenter/VueNix/wiki/Old-Design)
 
-[Old Implementations]()
+[Old Implementation](https://github.com/VizCenter/VueNix/wiki/Old-Implementation)
 
-[Current Design]()
+[Current Design](https://github.com/VizCenter/VueNix/wiki/Current-Design)
 
-[Current Implementations]()
+[Current Implementations](https://github.com/VizCenter/VueNix/wiki/Current-Implementation)
 
-[Future TODO]()
+[Future](https://github.com/VizCenter/VueNix/wiki/Future)
 
 [Project Management](http://htmlpreview.github.io/?https://github.com/VizCenter/VueNixProjectMgmt/blob/master/ProjectMgmt.html)
