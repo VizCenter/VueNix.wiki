@@ -9,7 +9,7 @@ A pipeline is essentially a tree of nodes. There are three categories of nodes i
 
 A session is represents a connection where a user is connected to VueNix. Once they are connected they can create one or more data flow pipelines. Each user can create one session with VueNix. The 1 on the ends of diagram indicates that one user can create one session. So one user can create one session in a VueNix Session. Once the session is established the user can create multiple visualization pipelines within the same session.
 
-<img src="https://github.com/VizCenter/VueNix/wiki/images/Session.png" width="400">
+<img src="https://github.com/VizCenter/VueNix/wiki/images/session.png" width="400">
 
 ### Joining a session
 
@@ -25,6 +25,9 @@ As soon as a user joins into a session it is welcome with a GUI. The GUI has thr
 * Filter Menu
 * Pipeline View
 
+<img src="https://github.com/VizCenter/VueNix/wiki/images/gui.png" width="400">
+
+
 
 <img src="https://github.com/VizCenter/VueNix/wiki/images/addfilters.png" width="400">
 
@@ -32,7 +35,6 @@ As soon as a user joins into a session it is welcome with a GUI. The GUI has thr
 
 <img src="https://github.com/VizCenter/VueNix/wiki/images/filters.png" width="400">
 
-<img src="https://github.com/VizCenter/VueNix/wiki/images/gui.png" width="400">
 
 <img src="https://github.com/VizCenter/VueNix/wiki/images/GUI.png" width="400">
 
