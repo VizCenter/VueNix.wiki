@@ -23,17 +23,31 @@ Multiple users can join the Visualization session. and also create multiple pipe
 ## Pipeline
 
 <img src="https://github.com/VizCenter/VueNix/wiki/images/addfilters.png" width="400">
+
 <img src="https://github.com/VizCenter/VueNix/wiki/images/addsources.png" width="400">
+
 <img src="https://github.com/VizCenter/VueNix/wiki/images/filters.png" width="400">
+
 <img src="https://github.com/VizCenter/VueNix/wiki/images/gui.png" width="400">
+
 <img src="https://github.com/VizCenter/VueNix/wiki/images/GUI.png" width="400">
+
 <img src="https://github.com/VizCenter/VueNix/wiki/images/GUIProxy.png" width="400">
+
 <img src="https://github.com/VizCenter/VueNix/wiki/images/JoinSession.png" width="400">
+
 <img src="https://github.com/VizCenter/VueNix/wiki/images/nodetypes.png" width="400">
+
 <img src="https://github.com/VizCenter/VueNix/wiki/images/pipeline.png" width="400">
+
 <img src="https://github.com/VizCenter/VueNix/wiki/images/removenode.png" width="400">
+
 <img src="https://github.com/VizCenter/VueNix/wiki/images/session.png" width="400">
+
 <img src="https://github.com/VizCenter/VueNix/wiki/images/Session.png" width="400">
+
 <img src="https://github.com/VizCenter/VueNix/wiki/images/sessionubi.png" width="400">
+
 <img src="https://github.com/VizCenter/VueNix/wiki/images/sources.png" width="400">
+
 <img src="https://github.com/VizCenter/VueNix/wiki/images/sources.png" workspace="400">
