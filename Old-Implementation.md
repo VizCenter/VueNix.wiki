@@ -1,1 +1,3 @@
 <img src="https://github.com/VizCenter/VueNix/wiki/images/VueNixUpdateImages.021.png">
+
+The old implementation was all written in common lisp. They were written piece by piece in the form of libraries that did different things. The names of the libraries are shown in the figure. This is an ideal implementation and as such will take more time to implement. However in the classical "Worse is Better vs The Right Thing" - this is the "Right Thing approach"
