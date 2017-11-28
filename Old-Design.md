@@ -1,3 +1,5 @@
+<img src="https://github.com/VizCenter/VueNix/wiki/images/VueNixUpdateImages.020.png">
+
 Figure above is the old system which is designed and developed in house. Our main language for the shell is Common Lisp. This is because common lisp gives us the ability to describe code as data and has design-time, debug-time, build-time and run-time all designed into its run-time. It is an extremely dynamic system with ability to write, run, recover from failure etc at run-time. Also since code is data we can easily represent code as graphical components and can also modify and introspect the entire system from the visual GUI.
 
 Inputs to the system can be any dataset coming from simulation-code running on supercomputers, big data-bases, sensors etc.
