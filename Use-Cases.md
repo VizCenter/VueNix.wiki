@@ -34,7 +34,6 @@ Multiple users can join the Visualization session. and also create multiple pipe
 
 <img src="https://github.com/VizCenter/VueNix/wiki/images/GUIProxy.png" width="400">
 
-<img src="https://github.com/VizCenter/VueNix/wiki/images/JoinSession.png" width="400">
 
 <img src="https://github.com/VizCenter/VueNix/wiki/images/nodetypes.png" width="400">
 
