@@ -28,19 +28,19 @@ As soon as a user joins into a session it is welcome with a GUI. The GUI has thr
 
 We would now like to start making our Visualization pipeline. Any visualization pipeline begins with a source object. We can get the list of the source objects by looking at the Source Menu.
 
-<img src="https://github.com/VizCenter/VueNix/wiki/images/sources.png" width="400">
+<img src="https://github.com/VizCenter/VueNix/wiki/images/sources.png" width="800">
 
 ### List Filters
 
 Along with the sources we also need a list of filters. This can be found in the Filters Menu. Just like in the sources menu when we select the filters menu we will be shown a list of filters available that can be put onto the source.
 
-<img src="https://github.com/VizCenter/VueNix/wiki/images/filters.png" width="400">
+<img src="https://github.com/VizCenter/VueNix/wiki/images/filters.png" width="800">
 
 ### Pipeline
 
 A pipeline is essentially a tree of nodes. There are three categories of nodes i.e. a data source node which is the starting data which has no inputs but just has an output. A sequence of algorithm nodes applied to one another. The algorithms a set of various algorithms applied to one another and a sink. Other users can join the session. The session can have one or more data flow pipelines.
 
-<img src="https://github.com/VizCenter/VueNix/wiki/images/pipeline.png" width="400">
+<img src="https://github.com/VizCenter/VueNix/wiki/images/pipeline.png" width="800">
 
 ### Node Types
 
@@ -55,7 +55,7 @@ The nodes that get added into the pipeline are of two basic types. The node prov
 
 The source that is selected from the sources menu basically creates a new pipeline. A source has no input connection and so it always gets applied to the root of the tree. Once the source is selected from the Source Menu it immediately becomes visible in the Pipeline View as a new pipeline
 
-<img src="https://github.com/VizCenter/VueNix/wiki/images/addsources.png" width="400">
+<img src="https://github.com/VizCenter/VueNix/wiki/images/addsources.png" width="800">
 
 ### Adding Filters into pipeline
 
@@ -67,23 +67,34 @@ Once sources are added we can next apply various filters. Filters take the sourc
 
 The pipeline viewer enables one to navigate all the elements in the pipeline and enable the current node. However we could simply remove the selected node from the pipeline browser.
 
-<img src="https://github.com/VizCenter/VueNix/wiki/images/removenode.png" width="400">
+<img src="https://github.com/VizCenter/VueNix/wiki/images/removenode.png" width="800">
 
 ### Enable/ Disable nodes
+
 The pipeline browser can also let one enable and disable nodes. The process is similar to removing a node but instead of deleting the current node we simply toggle it to be enabled or disabled. This means that the object will either be shown or not in the environment.
 
 ### Overall View
 
 Below we see all the functionality in one image. 
 
-<img src="https://github.com/VizCenter/VueNix/wiki/images/GUI.png" width="400">
+<img src="https://github.com/VizCenter/VueNix/wiki/images/GUI.png" width="800">
 
 ## High Performance 
 
-<img src="https://github.com/VizCenter/VueNix/wiki/images/GUIProxy.png" width="400">
+### Connection to a HPC session
+
+<img src="https://github.com/VizCenter/VueNix/wiki/images/sessionHPC.png" width="800">
+
+### Proxy
+
+<img src="https://github.com/VizCenter/VueNix/wiki/images/GUIProxy.png" width="800">
 
 ## Ubiquitous 
 
-<img src="https://github.com/VizCenter/VueNix/wiki/images/sessionubi.png" width="400">
+### Connection to a shared server with same session
 
-<img src="https://github.com/VizCenter/VueNix/wiki/images/workspace.png" width="400">
+<img src="https://github.com/VizCenter/VueNix/wiki/images/sessionubi.png" width="800">
+
+### Multiple environments all serving the same VueNix session
+
+<img src="https://github.com/VizCenter/VueNix/wiki/images/workspace.png" width="800">
