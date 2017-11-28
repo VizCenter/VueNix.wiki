@@ -1,6 +1,6 @@
 <img src="https://github.com/VizCenter/VueNix/wiki/images/VueNixUpdateImages.024.png">
 
-The 'new design in figure above is simply a mixed bag of different open source software. The interface will still be Common Lisp. However The main development here will be generating Common Lisp bindings for the various components and stitching them together.
+The new design in figure above is simply a mixed bag of different open source software. The interface will still be Common Lisp. However The main development here will be generating Common Lisp bindings for the various components and stitching them together.
 
 It is not clear how complete ubiquity can be achieved with this design. But the first two goals and to a certain extent the third goal as well can be achieved by leveraging ParaView's capabilities and providing a VR front-end for it.
 
