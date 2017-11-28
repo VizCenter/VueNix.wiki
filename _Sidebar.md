@@ -16,4 +16,4 @@
 
 [Future TODO]()
 
-[Project Management](ProjectMgmt.html)
+[Project Management](http://htmlpreview.github.io/?https://github.com/VizCenter/VueNixProjectMgmt/blob/master/ProjectMgmt.html)
